@@ -1,7 +1,7 @@
 {
   "$comment": "特征级兼容清单（E5 四档）。每个特征回答：在已核验宿主上是什么档位、缺席时降级成什么、证据强度如何。scripts/check-compat.mjs 校验它覆盖 lib/client.js 的全部 FEATURE_KEYS。",
   "version": 1,
-  "hostVerified": "0.2.2-rc.1",
+  "hostVerified": "0.2.2-rc.1, 0.3.0-rc.2",
   "statusLegend": {
     "native": "官方契约在场，走原生通道",
     "legacy": "契约缺席，走既有 DOM / 启发式兜底",
